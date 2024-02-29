@@ -8,6 +8,12 @@ const config: Config = {
   ],
   theme: {
     extend: {
+      fontFamily: {
+        lato: ["Lato", "sans-serif"],
+        parabola: ["Parabola", "sans-serif"],
+        roboto: ["Roboto", "sans-serif"],
+        alice: ["Alice", "sans-serif"],
+      },
     },
   },
   plugins: [],
