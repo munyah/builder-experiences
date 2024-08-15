@@ -1,3 +1,5 @@
+import { Metadata, ResolvingMetadata } from "next";
+
 import { builder } from "@builder.io/sdk";
 import { RenderBuilderContent } from "../../components/builder";
 
@@ -11,6 +13,16 @@ interface PageProps {
 }
 
 export default async function Page(props: PageProps) {
+  const { content, builderModelName } = await getTheBuilderContent(props);
+  return (
+    <>
+      {/* Render the Builder page */}
+      <RenderBuilderContent content={content} model={builderModelName} />
+    </>
+  );
+}
+
+async function getTheBuilderContent(props: PageProps) {
   const builderModelName = "page";
 
   const content = await builder
@@ -23,11 +35,21 @@ export default async function Page(props: PageProps) {
     })
     // Convert the result to a promise
     .toPromise();
-
-  return (
-    <>
-      {/* Render the Builder page */}
-      <RenderBuilderContent content={content} model={builderModelName} />
-    </>
-  );
+  return { content, builderModelName };
 }
+
+export async function generateMetadata(props: PageProps,
+  parent: ResolvingMetadata
+): Promise<Metadata> {
+  const { content } = await getTheBuilderContent(props);
+
+  return {
+    title: content?.data?.title,
+    description: content?.data?.description,
+    openGraph: {
+      title: content?.data?.title,
+      description: content?.data?.description,
+      images: [content?.data?.image],
+    },
+  }
+};
