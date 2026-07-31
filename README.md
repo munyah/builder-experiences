@@ -29,8 +29,10 @@ To learn more about Next.js, take a look at the following resources:
 
 You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
 
-## Deploy on Vercel
+## Deploy
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+This project can be deployed to any of the following platforms:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+- **Vercel** — The easiest option, created by the Next.js team. See the [Vercel deployment documentation](https://nextjs.org/docs/deployment) for details.
+- **Netlify** — Supports Next.js via the `@netlify/plugin-nextjs` adapter. See the [Netlify Next.js docs](https://docs.netlify.com/frameworks/next-js/overview/) for details.
+- **Cloudflare Pages** — Deploy to Cloudflare's edge network using the `@cloudflare/next-on-pages` adapter. See the [Cloudflare Next.js docs](https://developers.cloudflare.com/pages/framework-guides/nextjs/) for details.
