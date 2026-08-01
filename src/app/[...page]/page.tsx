@@ -1,5 +1,7 @@
 import { Metadata, ResolvingMetadata } from "next";
 
+export const runtime = "edge";
+
 import { builder } from "@builder.io/sdk";
 import { RenderBuilderContent } from "../../components/builder";
 
