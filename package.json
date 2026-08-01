@@ -9,7 +9,7 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "@builder.io/dev-tools": "^0.2.21",
+    "@builder.io/dev-tools": "^1.78.0",
     "@builder.io/react": "^3.2.5",
     "@builder.io/sdk": "^2.2.2",
     "@builder.io/widgets": "^1.2.24",
