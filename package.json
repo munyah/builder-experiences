@@ -6,10 +6,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint",
-    "pages:build": "npx @cloudflare/next-on-pages",
-    "pages:deploy": "npm run pages:build && wrangler pages deploy",
-    "pages:preview": "npm run pages:build && wrangler pages dev"
+    "lint": "next lint"
   },
   "dependencies": {
     "@builder.io/dev-tools": "^1.78.0",
